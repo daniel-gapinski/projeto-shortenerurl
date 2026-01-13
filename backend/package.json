@@ -1,0 +1,26 @@
+{
+  "name": "shortenerurl",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "base-x": "^5.0.1",
+    "base62": "^2.0.2",
+    "cassandra-driver": "^4.8.0",
+    "cors": "^2.8.5",
+    "hashids": "^2.3.0",
+    "redis": "^5.10.0",
+    "tsx": "^4.21.0"
+  }
+}
