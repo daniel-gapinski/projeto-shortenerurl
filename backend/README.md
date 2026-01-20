@@ -47,11 +47,11 @@ server.ts
 Execute dentro de cada pasta:
 npm install
 
-3. Docker
+3. Docker (necessário ter instalado o docker na máquina)
 3.1. docker run -p 6379:6379 redis
 3.2. docker run -p 9042:9042 cassandra
 
-4. Acessar Container do banco de dados através de docker exec -it cassandra cqlsh
+4. Acessar Container do banco de dados através de: docker exec -it cassandra cqlsh
 
 5. Criar tabela 
 CREATE KEYSPACE shortener WITH replication = {
