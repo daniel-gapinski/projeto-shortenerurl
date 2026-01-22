@@ -40,8 +40,7 @@ server.ts
 
 ## Como Rodar o Projeto Localmente
 
-1.  git clone
-    git clone
+1.  git clone https://github.com/daniel-gapinski/projeto-shortenerurl.git
 
 2. Instalar dependências
 Execute dentro de cada pasta:
