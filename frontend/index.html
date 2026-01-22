@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encurtador de URL</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <h1>🔗 Encurtador de URL</h1>
+
+        <form id="shortenerForm">
+            <input type="url" id="longUrl" placeholder="Cole aqui a URL longa" required />
+            <button type="submit">Encurtar</button>
+        </form>
+
+        <div id="result" class="hidden">
+            <p>URL encurtada:</p>
+            <a id="shortUrl" href="#" target="_blank"></a>
+        </div>
+
+        <p id="error" class="error hidden"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
