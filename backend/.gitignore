@@ -1,0 +1,13 @@
+# Node Modules
+node_modules/
+
+# Variáveis de ambiente
+.env
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+cha
