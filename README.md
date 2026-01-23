@@ -43,12 +43,13 @@ server.ts
 1.  git clone https://github.com/daniel-gapinski/projeto-shortenerurl.git
 
 2. Instalar dependências
-Execute dentro de cada pasta:
+Execute dentro da pasta backend:
 npm install
 
-3. Docker (necessário ter instalado o docker na máquina)
-3.1. docker run -p 6379:6379 redis
-3.2. docker run -p 9042:9042 cassandra
+3. Docker (necessário ter instalado o docker na máquina): Dentro da pasta backend execute:
+3.1. docker run -d -p 6379:6379 --name redis redis
+3.2. docker run -d -p 9042:9042 --name cassandra cassandra
+3.3. Verificar se as imagens esão rodando: docker ps -a
 
 4. Acessar Container do banco de dados através de: docker exec -it cassandra cqlsh
 
